@@ -3,5 +3,13 @@
 </FilesMatch>
 
 RewriteEngine On
+
 RewriteCond %{REQUEST_METHOD} !^(GET|HEAD)$
 RewriteRule ^ - [F,L]
+
+RewriteRule ^(wp-admin|wp-content|wp-includes|wp-json)(/|$) - [F,L,NC]
+
+RewriteCond %{QUERY_STRING} (^|&)rest_route(=|&|$) [NC]
+RewriteRule ^ - [F,L]
+
+RewriteRule (^|/)\.(git|svn|env|ssh|aws) - [F,L,NC]

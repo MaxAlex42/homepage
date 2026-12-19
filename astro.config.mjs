@@ -6,6 +6,8 @@ import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import { unified } from "@astrojs/markdown-remark";
 
+import sitemap from "@astrojs/sitemap";
+
 // https://astro.build/config
 export default defineConfig({
   site: "https://maxalex42.net",
@@ -22,6 +24,6 @@ export default defineConfig({
     locales: ["at", "en"],
     defaultLocale: "en"
   },
-  integrations: [react()],
+  integrations: [react(), sitemap()],
   trailingSlash: "never",
 });
