@@ -26,4 +26,7 @@ export default defineConfig({
   },
   integrations: [react(), sitemap()],
   trailingSlash: "never",
+  build: {
+    inlineStylesheets: 'never',
+},
 });
