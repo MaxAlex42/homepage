@@ -7,7 +7,13 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
-    version: "0.0.7",
+  version: "0.0.9",
+    title: "Add custom favicon",
+    description: "Added a custom, self-pixeled favicon",
+    date: "2026-12-19"
+  },
+  {
+    version: "0.0.8",
     title: "Update dependencies",
     description: "",
     date: "2026-12-19"
